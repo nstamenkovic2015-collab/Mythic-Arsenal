@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " L ",
+    "LSL",
+    " B "
+  ],
+  "key": {
+    "L": "minecraft:lightning_rod",
+    "S": "minecraft:netherite_sword",
+    "B": "minecraft:breeze_rod"
+  },
+  "result": { "id": "mythicarsenal:stormbreaker", "count": 1 }
+}

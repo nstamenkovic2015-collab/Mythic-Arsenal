@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "EEE",
+    " H ",
+    " Y "
+  ],
+  "key": {
+    "E": "minecraft:echo_shard",
+    "H": "minecraft:netherite_hoe",
+    "Y": "minecraft:ender_eye"
+  },
+  "result": { "id": "mythicarsenal:voidreaper", "count": 1 }
+}

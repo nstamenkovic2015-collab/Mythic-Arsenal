@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " M ",
+    "BSB",
+    " F "
+  ],
+  "key": {
+    "M": "minecraft:magma_cream",
+    "B": "minecraft:blaze_rod",
+    "S": "minecraft:netherite_sword",
+    "F": "minecraft:fire_charge"
+  },
+  "result": { "id": "mythicarsenal:phoenix_edge", "count": 1 }
+}
